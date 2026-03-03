@@ -1,0 +1,74 @@
+/*
+To change this license header, choose License Headers in Project Properties.
+To change this template file, choose Tools | Templates
+and open the template in the editor.
+*/
+/* 
+    Created on : 19 jul. 2022, 19:24:56
+    Author     : 57314
+*/
+
+body {
+    width: 400px;
+    background: #90a4ae;
+    padding: 30px;
+    margin: auto;
+    margin-top: 100px;
+    border-radius: 4px;
+    font-family: 'liberation serif ';
+    
+}
+h1{
+    font-size: 30px;
+    margin-bottom: 22px;
+}
+input{
+    font-size: 15px;
+    width: 70%;
+    background: #90a4ae;
+    padding: 10px;
+    border-radius: 4px;
+    margin-bottom: 8px;
+    border: 1px solid #1f53c5;
+    font-family: 'liberation serif ';
+}
+select{
+    font-size: 15px;
+    width: 70%;
+    background: #90a4ae;
+    padding: 10px;
+    border-radius: 4px;
+    margin-bottom: 8px;
+    border: 1px solid #1f53c5;
+    font-family: 'liberation serif ';
+}
+textarea{
+    font-size: 15px;
+    width: 70%;
+    background: #90a4ae;
+    padding: 10px;
+    border-radius: 4px;
+    margin-bottom: 8px;
+    border: 1px solid #1f53c5;
+    font-family: 'liberation serif ';
+}
+button{
+     font-size: 15px;
+    width: 40%;
+    background: #5b9ec0;
+    padding: 10px;
+    border-radius: 4px;
+    margin-bottom: 8px;
+    border: 1px solid #215bda;
+    font-family: 'liberation serif ';
+}
+footer{
+    position: relative;
+    margin-top: -10px;
+    width: 100%;
+    padding: 10px;
+    clear: both;
+    background: #90a4ae;
+    text-align: right;
+     
+}
